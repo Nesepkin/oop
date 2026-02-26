@@ -1,0 +1,17 @@
+D:\бгуир\лабы\oop\lab1\obj\Debug\net8.0\lab1.GeneratedMSBuildEditorConfig.editorconfig
+D:\бгуир\лабы\oop\lab1\obj\Debug\net8.0\lab1.AssemblyInfoInputs.cache
+D:\бгуир\лабы\oop\lab1\obj\Debug\net8.0\lab1.AssemblyInfo.cs
+D:\бгуир\лабы\oop\lab1\obj\Debug\net8.0\lab1.csproj.CoreCompileInputs.cache
+D:\бгуир\лабы\oop\lab1\bin\Debug\net8.0\lab1.exe
+D:\бгуир\лабы\oop\lab1\bin\Debug\net8.0\lab1.deps.json
+D:\бгуир\лабы\oop\lab1\bin\Debug\net8.0\lab1.runtimeconfig.json
+D:\бгуир\лабы\oop\lab1\bin\Debug\net8.0\lab1.dll
+D:\бгуир\лабы\oop\lab1\bin\Debug\net8.0\lab1.pdb
+D:\бгуир\лабы\oop\lab1\obj\Debug\net8.0\lab1.dll
+D:\бгуир\лабы\oop\lab1\obj\Debug\net8.0\refint\lab1.dll
+D:\бгуир\лабы\oop\lab1\obj\Debug\net8.0\lab1.pdb
+D:\бгуир\лабы\oop\lab1\obj\Debug\net8.0\lab1.genruntimeconfig.cache
+D:\бгуир\лабы\oop\lab1\obj\Debug\net8.0\ref\lab1.dll
+D:\бгуир\лабы\oop\lab1\bin\Debug\net8.0\PlantUml.Net.dll
+D:\бгуир\лабы\oop\lab1\obj\Debug\net8.0\lab1.csproj.AssemblyReference.cache
+D:\бгуир\лабы\oop\lab1\obj\Debug\net8.0\lab1.csproj.Up2Date
